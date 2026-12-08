@@ -50,6 +50,7 @@ The LLM is replaced by a mock server, so no GPU or model is needed.
 | `data/` | Your inputs and outputs (not committed) |
 
 ## AI assistance
-Developed with help from Claude Opus 5.5 (Anthropic), used through Claude Code, for code,
-tests and documentation. The author chose the project and its scope, ran transcription and
+The author chose the project and its scope, ran transcription and
 generation, and reviewed and is responsible for all content.
+Developed with help from Claude Opus 5.5 (Anthropic), used through Claude Code, for code,
+tests and documentation. 
