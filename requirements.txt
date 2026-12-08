@@ -1,0 +1,5 @@
+openai
+jiwer
+python-dotenv
+pypdf
+pytest
